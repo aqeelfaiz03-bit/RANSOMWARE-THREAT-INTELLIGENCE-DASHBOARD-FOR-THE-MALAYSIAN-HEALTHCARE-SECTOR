@@ -1,0 +1,15 @@
+{
+    "files.exclude": {
+        "COMPLETION_SUMMARY.md": true,
+        "DELIVERY_MANIFEST.md": true,
+        "FINAL_CHECKLIST.md": true,
+        "FINAL_DELIVERY_REPORT.md": true,
+        "IMPROVEMENTS_SUMMARY.md": true,
+        "QUICK_REFERENCE.md": true,
+        "REALTIME_INTEGRATION.md": true,
+        "REALTIME_WALKTHROUGH.md": true,
+        "WORKFLOWS.md": true,
+        "temp_check_pdf.py": true,
+        "scratch": true
+    }
+}

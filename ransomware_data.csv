@@ -1,0 +1,29 @@
+year,ransomware_family,attack_type,impact_level,sector,country
+2021,Conti,Data Encryption,High,Healthcare,Malaysia
+2021,LockBit,Double Extortion,High,Healthcare,Malaysia
+2021,REvil,Double Extortion,High,Healthcare,Malaysia
+2021,DarkSide,Data Encryption,Medium,Healthcare,Malaysia
+
+2022,LockBit,Double Extortion,High,Healthcare,Malaysia
+2022,BlackCat,Triple Extortion,High,Healthcare,Malaysia
+2022,Conti,Data Encryption,Medium,Healthcare,Malaysia
+2022,Hive,Double Extortion,High,Healthcare,Malaysia
+2022,AvosLocker,Data Encryption,Medium,Healthcare,Malaysia
+
+2023,LockBit,Double Extortion,High,Healthcare,Malaysia
+2023,BlackBasta,Double Extortion,High,Healthcare,Malaysia
+2023,BlackCat,Triple Extortion,High,Healthcare,Malaysia
+2023,Cl0p,Data Exfiltration,Medium,Healthcare,Malaysia
+2023,ALPHV,Triple Extortion,High,Healthcare,Malaysia
+
+2024,LockBit,Double Extortion,High,Healthcare,Malaysia
+2024,BlackCat,Triple Extortion,High,Healthcare,Malaysia
+2024,Akira,Double Extortion,Medium,Healthcare,Malaysia
+2024,Play,Data Encryption,Medium,Healthcare,Malaysia
+2024,Medusa,Data Exfiltration,Medium,Healthcare,Malaysia
+
+2025,LockBit,Double Extortion,High,Healthcare,Malaysia
+2025,BlackBasta,Double Extortion,High,Healthcare,Malaysia
+2025,Akira,Data Encryption,Medium,Healthcare,Malaysia
+2025,Medusa,Data Exfiltration,Medium,Healthcare,Malaysia
+2025,Cl0p,Data Exfiltration,Medium,Healthcare,Malaysia

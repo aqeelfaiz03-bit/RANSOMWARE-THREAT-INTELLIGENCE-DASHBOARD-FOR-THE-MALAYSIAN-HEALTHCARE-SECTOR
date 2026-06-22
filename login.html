@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login – SOC Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #020617;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial;
+    color: #e5e7eb;
+}
+
+.login-box {
+    background: #020617;
+    border: 1px solid #1e293b;
+    padding: 40px;
+    width: 360px;
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+h2 {
+    margin: 0 0 10px;
+}
+
+p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    color: white;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.error {
+    margin-top: 10px;
+    color: #f87171;
+    font-size: 13px;
+}
+
+.hint {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <h2>SOC Analyst Login</h2>
+    <p>Ransomware Threat Intelligence Dashboard</p>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+
+    {% if error %}
+    <div class="error">{{ error }}</div>
+    {% endif %}
+
+    <div class="hint">
+        Demo access:<br>
+        Username: <b>admin</b><br>
+        Password: <b>admin123</b>
+    </div>
+
+    <div class="hint">
+        Don't have an account? <a href="{{ url_for('register') }}" style="color: #38bdf8;">Register here</a>
+    </div>
+</div>
+
+</body>
+</html>

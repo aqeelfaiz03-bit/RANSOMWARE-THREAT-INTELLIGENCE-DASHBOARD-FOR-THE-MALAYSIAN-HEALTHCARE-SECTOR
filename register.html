@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Register – SOC Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #020617;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial;
+    color: #e5e7eb;
+}
+
+.register-box {
+    background: #020617;
+    border: 1px solid #1e293b;
+    padding: 40px;
+    width: 360px;
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgba(0,0,0,0.6);
+}
+
+h2 {
+    margin: 0 0 10px;
+}
+
+p {
+    color: #94a3b8;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    color: white;
+    border-radius: 6px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    color: white;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.error {
+    margin-top: 10px;
+    color: #f87171;
+    font-size: 13px;
+}
+
+.link {
+    margin-top: 15px;
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+}
+
+.link a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="register-box">
+    <h2>SOC Analyst Register</h2>
+    <p>Ransomware Threat Intelligence Dashboard</p>
+
+    <form method="POST">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" name="password" placeholder="Password" required>
+        <select name="role" required>
+            <option value="">Select Role</option>
+            <option value="SOC Analyst">SOC Analyst</option>
+            <option value="Security Engineer">Security Engineer</option>
+            <option value="Administrator">Administrator</option>
+        </select>
+        <button type="submit">Register</button>
+    </form>
+
+    {% if error %}
+    <div class="error">{{ error }}</div>
+    {% endif %}
+
+    <div class="link">
+        Already have an account? <a href="{{ url_for('login') }}">Login here</a>
+    </div>
+</div>
+
+</body>
+</html>

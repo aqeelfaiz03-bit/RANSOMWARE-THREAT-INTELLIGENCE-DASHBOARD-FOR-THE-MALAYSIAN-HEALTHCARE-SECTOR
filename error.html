@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Error – SOC Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: #020617;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", Arial;
+    color: #e5e7eb;
+}
+
+.error-box {
+    background: #020617;
+    border: 2px solid #f87171;
+    padding: 40px;
+    width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 0 40px rgba(248,113,113,0.3);
+    text-align: center;
+}
+
+h2 {
+    color: #f87171;
+    margin: 0 0 20px;
+}
+
+p {
+    color: #94a3b8;
+    font-size: 16px;
+    margin: 0 0 30px;
+}
+
+a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="error-box">
+    <h2>Error Occurred</h2>
+    <p>{{ error }}</p>
+    <a href="{{ url_for('login') }}">Return to Login</a>
+</div>
+
+</body>
+</html>
